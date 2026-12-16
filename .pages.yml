@@ -43,18 +43,18 @@ content:
           - name: titulo
             label: Título principal
             type: text
-            description: Use **texto** para destacar em vermelho. Enter = quebra de linha.
+            description: Use `**texto**` para destacar em vermelho. Enter = quebra de linha.
           - name: texto
             label: Texto abaixo do título
             type: text
-            description: Use **texto** para destacar em branco/negrito.
+            description: Use `**texto**` para destacar em branco/negrito.
           - { name: aviso_vagas, label: Aviso de vagas (o mês é colocado automaticamente), type: string }
           - { name: imagem, label: Foto, type: image }
           - { name: imagem_alt, label: Descrição da foto (acessibilidade), type: string }
           - name: parceiro_texto
             label: Texto do banner da faculdade parceira
             type: text
-            description: Use **texto** para destacar.
+            description: Use `**texto**` para destacar.
           - name: parceiro_link
             label: Link do banner
             type: string
@@ -65,8 +65,8 @@ content:
         label: Resultados
         type: object
         fields:
-          - { name: titulo, label: Título, type: string, description: "Use **texto** para destacar." }
-          - { name: texto, label: Texto, type: text, description: "Use **texto** para destacar." }
+          - { name: titulo, label: Título, type: string, description: "Use `**texto**` para destacar." }
+          - { name: texto, label: Texto, type: text, description: "Use `**texto**` para destacar." }
           - { name: selo_texto, label: Selo - texto, type: string }
           - { name: selo_destaque, label: Selo - número em destaque, type: string }
           - name: imagens
@@ -81,7 +81,7 @@ content:
         label: Depoimentos
         type: object
         fields:
-          - { name: titulo, label: Título, type: string, description: "Use **texto** para destacar." }
+          - { name: titulo, label: Título, type: string, description: "Use `**texto**` para destacar." }
           - name: lista
             label: Depoimentos
             type: object
@@ -95,7 +95,7 @@ content:
         label: O Método
         type: object
         fields:
-          - { name: titulo, label: Título, type: string, description: "Use **texto** para destacar." }
+          - { name: titulo, label: Título, type: string, description: "Use `**texto**` para destacar." }
           - { name: texto, label: Texto, type: text }
           - name: pilares
             label: Pilares (numerados automaticamente na ordem)
@@ -109,7 +109,7 @@ content:
         label: Diferenciais
         type: object
         fields:
-          - { name: titulo, label: Título, type: string, description: "Use **texto** para destacar." }
+          - { name: titulo, label: Título, type: string, description: "Use `**texto**` para destacar." }
           - { name: texto, label: Texto, type: text }
           - name: itens
             label: Diferenciais (os ícones seguem a ordem atual)
@@ -123,13 +123,13 @@ content:
         label: Sobre mim
         type: object
         fields:
-          - { name: titulo, label: Título, type: string, description: "Use **texto** para destacar." }
+          - { name: titulo, label: Título, type: string, description: "Use `**texto**` para destacar." }
           - { name: imagem, label: Foto, type: image }
           - { name: imagem_alt, label: Descrição da foto, type: string }
           - { name: trofeus_numero, label: Selo de troféus - número, type: string }
           - { name: trofeus_texto, label: Selo de troféus - texto, type: string }
           - { name: citacao, label: Frase em destaque, type: string }
-          - { name: texto_1, label: Primeiro parágrafo, type: text, description: "Use **texto** para destacar." }
+          - { name: texto_1, label: Primeiro parágrafo, type: text, description: "Use `**texto**` para destacar." }
           - name: cards
             label: Cartões de conquistas
             type: object
@@ -138,9 +138,9 @@ content:
               - { name: icone, label: Ícone (emoji), type: string }
               - { name: titulo, label: Título, type: string }
               - { name: texto, label: Texto, type: text }
-          - { name: destaque, label: Caixa de destaque, type: text, description: "Use **texto** para destacar." }
-          - { name: texto_2, label: Segundo parágrafo, type: text, description: "Use **texto** para destacar." }
-          - { name: fechamento, label: Frase final, type: text, description: "Use **texto** para destacar." }
+          - { name: destaque, label: Caixa de destaque, type: text, description: "Use `**texto**` para destacar." }
+          - { name: texto_2, label: Segundo parágrafo, type: text, description: "Use `**texto**` para destacar." }
+          - { name: fechamento, label: Frase final, type: text, description: "Use `**texto**` para destacar." }
 
       - name: rodape
         label: Rodapé
