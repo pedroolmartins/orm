@@ -2,10 +2,10 @@
   "contato": {
     "whatsapp_numero": "5531971783408",
     "whatsapp_mensagem": "Olá, João! Tenho interesse em performar em alto nível com o Acompanhamento VIP da ORM TEAM. Como funciona o seu método?",
-    "botao_texto": "⚡ ENTRAR PARA CONSULTORIA VIP"
+    "botao_texto": "⚡ ENTRAR PARA CONSULTORIA"
   },
   "inicio": {
-    "selo": "Acompanhamento VIP • Método Validado",
+    "selo": "Acompanhamento VIP ",
     "titulo": "Conquiste o físico que **VOCÊ QUER,**\nsem a enrolação **QUE VOCÊ ODEIA.**",
     "texto": "Chega de desperdiçar energia com fichas de gaveta e dietas insustentáveis. O que te separa do seu objetivo é uma **estratégia de alta performance, cirúrgica e direta ao ponto**. Você garante a disciplina e eu construo o mapa definitivo para a sua evolução.",
     "aviso_vagas": "Poucas vagas disponíveis em",
@@ -18,7 +18,7 @@
     "titulo": "Resultados **Incontestáveis**",
     "texto": "Não é sobre ter a rotina perfeita ou genética privilegiada. É sobre **estratégia, precisão e constância**. Evoluções estéticas construídas com método.",
     "selo_texto": "O método que já transformou",
-    "selo_destaque": "+ de 1.500 alunos.",
+    "selo_destaque": "+ de 900 alunos.",
     "imagens": [
       {
         "imagem": "/img/WhatsApp Image 2026-02-26 at 10.03.34.webp",
@@ -33,11 +33,11 @@
         "alt": "Antes e Depois 3"
       },
       {
-        "imagem": "/img/WhatsApp Image 2026-02-26 at 10.03.59.webp",
+        "imagem": "/img/19395ab5-119d-4c59-bc99-02e6622f5ab3.jpeg",
         "alt": "Antes e Depois 4"
       },
       {
-        "imagem": "/img/WhatsApp Image 2026-08-08 at 12.05.32.webp",
+        "imagem": "/img/img-4092.jpeg",
         "alt": "Antes e Depois 5"
       }
     ]
@@ -147,11 +147,11 @@
       },
       {
         "icone": "📈",
-        "titulo": "Treinador Validado",
+        "titulo": "Treinador há 8 anos",
         "texto": "Mais de 20 troféus preparando atletas e moldando físicos reais."
       }
     ],
-    "destaque": "Mas a consultoria não é sobre palco.\n**É sobre performance na vida real.**",
+    "destaque": "Mas a consultoria não é para atletas que querem competir.\n**É para quem quer perfomar na vida real.**",
     "texto_2": "Hoje, aplico o mesmo nível de estratégia utilizado em preparação competitiva adaptado para homens e mulheres que querem evoluir sem viver como atletas. Minha abordagem une experiência prática, ciência e controle absoluto de variáveis.",
     "fechamento": "A ORM TEAM é o equilíbrio exato entre\n**a transformação e a alta performance.**"
   },
